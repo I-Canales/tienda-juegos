@@ -5,6 +5,7 @@
   "dependencies": {
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/user-event": "^13.5.0",
+    "axios": "^1.22.0",
     "bootstrap": "^5.3.8",
     "react": "^19.2.0",
     "react-bootstrap": "^2.10.10",
@@ -22,18 +23,12 @@
     "@testing-library/react": "^16.3.3",
     "babel-loader": "^9.2.1",
     "babel-plugin-istanbul": "^7.0.1",
-    "jasmine-core": "^5.13.0",
-    "karma": "^6.4.4",
-    "karma-chrome-launcher": "^3.2.0",
-    "karma-coverage": "^2.2.1",
-    "karma-jasmine": "^5.1.0",
-    "karma-webpack": "^5.0.1",
     "webpack": "^5.112.2"
   },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
-    "test": "karma start karma.conf.js",
+    "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
   "eslintConfig": {
@@ -52,5 +47,6 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
-  }
+  },
+  "proxy": "http://127.0.0.1:8080"
 }
