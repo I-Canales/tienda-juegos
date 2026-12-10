@@ -14,10 +14,20 @@ function ProductCard({ producto }) {
         alt={producto.nombre}
         style={{ height: 160, objectFit: "cover" }}
       />
+
       <Card.Body className="d-flex flex-column">
-        <Card.Title as="h3" className="h5">{producto.nombre}</Card.Title>
-        <Card.Text className="text-success fw-bold">{formatearPrecio(producto.precio)}</Card.Text>
-        <Button className="mt-auto" onClick={() => agregarAlCarrito(producto.id)}>
+        <Card.Title as="h3" className="h5">
+          {producto.nombre}
+        </Card.Title>
+
+        <Card.Text className="text-success fw-bold">
+          {formatearPrecio(producto.precio)}
+        </Card.Text>
+
+        <Button
+          className="mt-auto"
+          onClick={() => agregarAlCarrito(producto)}
+        >
           Añadir al carrito
         </Button>
       </Card.Body>

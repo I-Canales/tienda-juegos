@@ -21,6 +21,7 @@ function NavBar() {
             <Nav.Link as={NavLink} to="/" end>Inicio</Nav.Link>
             <Nav.Link as={NavLink} to="/productos">Productos</Nav.Link>
             <Nav.Link as={NavLink} to="/contacto">Contacto / Registro</Nav.Link>
+            <Nav.Link as={NavLink} to="/acceso">Mi cuenta</Nav.Link>
           </Nav>
         </Navbar.Collapse>
       </Container>
